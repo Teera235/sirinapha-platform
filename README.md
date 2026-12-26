@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="SIRINAPHA: satellite and AI fishing guidance for Thai small scale fishers" width="100%">
+  <img src="docs/images/coast.jpg" alt="The Samut Sakhon coast and the Gulf of Thailand from Sentinel-2, January 2025" width="100%">
 </p>
+<p align="center"><sub>Where the pilot runs: the Samut Sakhon coast from a real Sentinel-2 image, with river sediment spreading into the Gulf of Thailand.</sub></p>
 
 <p align="center">
   <img alt="Python 3.11" src="https://img.shields.io/badge/python-3.11-222222?style=flat-square">
@@ -23,6 +24,8 @@ Small scale fishers in the Gulf of Thailand decide where to go from experience, 
 SIRINAPHA (Baan-Pla Link) closes that gap. It pulls the data, scores each area of sea, and sends the result as a short message on LINE, the app fishers already use. In a pilot with fishers in Samut Sakhon, the suitability index matched real catch locations more than 83% of the time, and fishers reported cutting fuel use by 18 to 30%.
 
 ## How it works
+
+<img src="docs/images/hero.png" alt="SIRINAPHA: satellite and AI fishing guidance for Thai small scale fishers" width="100%">
 
 ![Architecture: six sources into a pipeline, the FSI engine, Supabase and LINE. Diagram by the author.](docs/images/architecture.png)
 
@@ -103,7 +106,7 @@ documents/             architecture notes and research write up
 
 Built by Teerathap Yaisungnoen with the SIRINAPHA team. 1st Runner Up, Hug Mae Hackathon. 2nd Runner Up, Thailand ICT Awards (TICTA) 2026, tertiary category. Live site: [fishsirinapha.com](https://fishsirinapha.com).
 
-Related: [Sirinapha-WebApp](https://github.com/Teera235/Sirinapha-WebApp), the mobile first map frontend.
+Related: [Sirinapha-WebApp](https://github.com/Teera235/sirinapha-app), the mobile first map frontend.
 
 ## License
 
